@@ -12,6 +12,6 @@ a run.
 | After 1.4 | Default worlds: seed plus settings | Each preset runs from one command |
 | Later | Graphical viewer (`macroquad` or `bevy` are candidates) | Runs separately from the simulation |
 
-- A save holds the format version, seed, random generator state, tick and all
-  dwarf state.
+- A save holds the format version, seed, random generator state, tick, all
+  dwarf state, objects, offers, relationships and rules.
 - Saves can later serve as [distributed](4-phase-distributed.md) checkpoints.

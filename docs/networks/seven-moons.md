@@ -18,6 +18,14 @@ flowchart LR
 | [1a status.rs](../zettels/1a-status.md) | Template |
 | [1b priority.rs](../zettels/1b-priority.md) | Template |
 | [1c action.rs](../zettels/1c-action.md) | Template |
+| [1g graph.rs and planner.rs](../zettels/1g-planner.md) | Template |
+| [1h framing.rs and belief.rs](../zettels/1h-framing.md) | Template |
+| [1i Scenarios as data](../zettels/1i-scenarios.md) | Plan |
+| [1j JEPA and scratchpad](../zettels/1j-jepa-scratchpad.md) | Plan |
+| [1k Economy scenarios](../zettels/1k-economy-scenarios.md) | Plan |
+| [1l Controller](../zettels/1l-controller.md) | Plan |
+| [1d Testing in Rust](../zettels/1d-rust-testing.md) | Guide |
+| [1m Code map](../zettels/1m-code-map.md) | Where everything is |
 | [2 AVX2](../zettels/2-phase-avx2.md) | SIMD |
 | [3 GPU](../zettels/3-phase-gpu.md) | CUDA |
 | [4 Distributed](../zettels/4-phase-distributed.md) | Three machines on the LAN |

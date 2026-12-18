@@ -6,12 +6,13 @@ The aim is education first, research second.
 
 | Task | Owner |
 |---|---|
-| Source code | You |
+| Source code | You (Claude encourages) |
 | Templates and outlines | Claude, in `docs/` only |
 | Type signatures | Claude may suggest and hint; you decide |
 | Basic tests | You (Claude encourages) |
 | Repetitive tests (tables, sweeps, scalar against SIMD or GPU) | Claude |
 | Other tests when you say you are exhausted | Claude |
+| Other code when you say you are exhausted | Claude |
 
 ## Comment style
 

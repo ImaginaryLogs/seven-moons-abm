@@ -4,16 +4,19 @@
 
 Safe Rust. Take the milestones in order; each leaves a program that runs.
 
-| Milestone | Files (`src/`) | Rust you learn | Done when |
-|---|---|---|---|
-| 1.1 State | `lib.rs`, `status.rs`, `priority.rs`, `action.rs` | Structs, enums, `match`, `Copy`, tests | Gates pick the right tier |
-| 1.2 Planning | `graph.rs`, `planner.rs` | Ownership, borrowing, traits, generics, closures | A budgeted A* finds a plan |
-| 1.3 World | `trace.rs` (with CSV output), `world.rs`, `main.rs` | Iterators, `fold`, `Result` | Tier 1 scarcity overrides Tier 4, with a full trace |
-| 1.4 Framing | `framing.rs`, `belief.rs` | Exhaustive matching, state machines | AB and BA give different graphs |
-| 1.5 Cognition | `somatic.rs`, `scratchpad.rs`, `tom.rs` | Const generics, arrays, arenas | Hysteresis, recovery lag and crystallisation are visible |
-| 1.6 Macros | a new `macros` crate | `macro_rules!`, then a derive macro | A struct derives its struct-of-arrays form |
-| 1.7 Threads | `world.rs` | `std::thread::scope`, `Send`, `Sync`, then `rayon` | Same seed, same result, for any thread count |
-| 1.8 JEPA | `logger.rs`, `nn.rs` | File I/O, slices, numerics | See below |
+| Milestone | Files (`src/`) | Rust you learn | Done when | State |
+|---|---|---|---|---|
+| 1.1 State | `agent/body/`, `agent/mind/action.rs` ([1f](1f-generics.md) for generics) | Structs, enums, `match`, `Copy`, tests | Urgency and the survival interrupt behave | Built |
+| 1.2 Planning | `agent/mind/graph.rs`, `planner.rs` ([1g](1g-planner.md)) | Ownership, borrowing, traits, generics, closures | A budgeted A* lowers weighted urgency, with a swappable need policy | Built |
+| 1.3 World | `world/`, `main.rs` | Iterators, `fold`, `Result` | A starving dwarf drops surplus for survival, with a full trace | Built |
+| 1.4 Framing | `agent/mind/framing.rs`, `belief.rs` ([1h](1h-framing.md)) | Exhaustive matching, state machines | AB and BA give different graphs | Built |
+| 1.5 Cognition | `agent/body/somatic.rs`, `agent/mind/scratchpad.rs`, `tom.rs` | Const generics, arrays, arenas | Hysteresis, recovery lag and crystallisation are visible | Stress and scratchpad built; no `tom.rs` |
+| 1.6 Macros | a new `macros` crate, [1e](1e-macros.md) | `macro_rules!`, then a derive macro | A struct derives its struct-of-arrays form | Not started |
+| 1.7 Threads | `world/world.rs` | `std::thread::scope`, `Send`, `Sync`, then `rayon` | Same seed, same result, for any thread count | Not started |
+| 1.8 JEPA | `logger.rs`, `nn.rs` | File I/O, slices, numerics | See below | Table controller only |
+
+Beyond these milestones there is now a [market](1k-economy-scenarios.md), death,
+objects and a [learned bias](1l-controller.md).
 
 ## Coming from Python and C++
 
@@ -38,7 +41,7 @@ Safe Rust. Take the milestones in order; each leaves a program that runs.
 
 ## Tests to write yourself
 
-- A starving agent with money still chooses survival.
+- A starving dwarf with money still chooses survival.
 - The planner never expands more nodes than its budget.
 - Two runs with one seed produce identical traces.
 

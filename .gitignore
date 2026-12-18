@@ -1,1 +1,4 @@
 /target
+/analysis/data
+__marimo__/
+__pycache__/
